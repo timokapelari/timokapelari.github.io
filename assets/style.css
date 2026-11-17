@@ -125,6 +125,7 @@ h2 { font-family: var(--serif); font-weight: 500; font-size: 1.85rem; margin: 0 
   font-size: .78rem; font-weight: 500; font-style: italic;
   background: var(--accent-soft); color: var(--accent);
 }
+.tldr { margin: 8px 0 0; font-size: .97rem; line-height: 1.55; }
 details { margin-top: 10px; }
 summary {
   cursor: pointer; display: inline-block; font-size: .86rem; font-weight: 500; color: var(--accent);
